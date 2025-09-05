@@ -1,4 +1,4 @@
-import type React from "react"
+import React from "react"
 import type { Metadata } from "next"
 import "./globals.css" // Imported globals.css file
 import { ThemeProvider } from "@mui/material/styles"
@@ -8,7 +8,7 @@ import { theme } from "./theme"
 export const metadata: Metadata = {
   title: "Production Calendar",
   description: "Production scheduling calendar with Material-UI",
-    generator: 'v0.app'
+    generator: 'vite'
 }
 
 export default function RootLayout({
